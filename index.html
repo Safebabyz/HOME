@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อสังหาฯ พรีเมียม | บ้านในฝันของคุณ</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">🏠PODD HOME</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">หน้าหลัก</a></li>
+                    <li><a href="#search-tools">ค้นหา</a></li>
+                    <li><a href="#properties">ทรัพย์สินแนะนำ</a></li>
+                    <li><a href="#contact">ติดต่อ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="home" class="hero-section">
+            <div class="overlay">
+                <h1>ค้นพบบ้านที่ใช่ สไตล์ที่เป็นคุณ</h1>
+                <p>เราคัดสรรอสังหาริมทรัพย์คุณภาพดีที่สุดสำหรับคุณ</p>
+                <div class="search-bar">
+                    <input type="text" placeholder="ค้นหา ทำเล, ราคา หรือประเภทบ้าน...">
+                    <button class="btn-primary">ค้นหา</button>
+                </div>
+            </div>
+        </section>
+        
+        <section id="search-tools" class="search-tools">
+            <div class="container">
+                <h2>ระบุความต้องการของคุณ</h2>
+                <div class="filters-bar">
+                    
+                    <select id="type-filter">
+                        <option value="">ทุกประเภท</option>
+                        <option value="บ้านเดี่ยว">บ้านเดี่ยว</option>
+                        <option value="ทาวน์โฮม">ทาวน์โฮม</option>
+                        <option value="คอนโด">คอนโด/อพาร์ทเมนท์</option>
+                        <option value="วิลล่า">วิลล่า</option>
+                    </select>
+                    
+                    <input type="number" id="min-price" placeholder="ราคาต่ำสุด (ล้านบาท)" step="0.1" min="0">
+                    
+                    <input type="number" id="max-price" placeholder="ราคาสูงสุด (ล้านบาท)" step="0.1" min="0">
+
+                    <button id="apply-filters" class="btn-primary">กรองผลลัพธ์</button>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <section id="properties" class="property-list">
+            <div class="container">
+                <h2>✨ ทรัพย์สินแนะนำพิเศษ</h2>
+                <div class="properties-grid">
+                    </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="contact-section container">
+            <h2>📞 ติดต่อเรา</h2>
+            <p>พร้อมปรึกษาเรื่องอสังหาริมทรัพย์? ติดต่อเราเพื่อรับข้อเสนอที่ดีที่สุด!</p>
+            
+            <div class="contact-info">
+                
+                <h3>สายด่วน (Hotline)</h3>
+                <a href="tel:+66894359923" class="contact-link phone">
+                    **089-435-9923**
+                </a>
+                
+                <h3>เพิ่มเพื่อน Line</h3>
+                <div class="line-qr-code">
+                    <img src="qr.jpeg" alt="Line QR Code" style="width: 180px; height: 180px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                    <p style="margin-top: 10px; font-size: 0.9em; color: #555;">สแกนเพื่อเพิ่มเพื่อน Line</p>
+                </div>
+                
+                <h3>อีเมลสอบถาม</h3>
+                <a href="mailto:safe23177@gmail.com" class="contact-link email">
+                    safe23177@gmail.com
+                </a>
+            </div>
+
+            <p class="form-intro">หรือกรอกแบบฟอร์มด้านล่าง เราจะติดต่อกลับโดยเร็วที่สุด</p>
+            <form class="contact-form">
+                <input type="text" placeholder="ชื่อ-นามสกุล">
+                <input type="email" placeholder="อีเมล">
+                <textarea placeholder="ข้อความ/ความต้องการของคุณ"></textarea>
+                <button type="submit" class="btn-primary">ส่งข้อความ</button>
+            </form>
+        </section>
+        </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Premier Home. สงวนลิขสิทธิ์ทั้งหมด</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script> 
+</body>
+</html>

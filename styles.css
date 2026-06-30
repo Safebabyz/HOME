@@ -1,0 +1,184 @@
+/* กำหนดค่าตัวแปรสีเพื่อความง่ายในการปรับเปลี่ยน */
+:root {
+    --primary-color: #0c7489; /* น้ำเงินอมเขียวเข้ม */
+    --secondary-color: #c09f80; /* ทองอ่อน/น้ำตาลเบจ */
+    --text-color: #333;
+    --light-bg: #fdfdfd; /* พื้นหลังสีขาวนวล */
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Base Style */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif; 
+    line-height: 1.6;
+    background-color: var(--light-bg); 
+    color: var(--text-color);
+    scroll-behavior: smooth; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header และ Navigation */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+    position: sticky; 
+    top: 0;
+    z-index: 100;
+}
+/* ... (โค้ด Header/Nav ที่เหลือ) ... */
+nav ul { list-style: none; display: flex; }
+nav ul li a { text-decoration: none; color: var(--text-color); font-weight: 600; margin-left: 25px; transition: color 0.3s; }
+nav ul li a:hover { color: var(--primary-color); }
+
+.logo { font-size: 1.8em; font-weight: 700; color: var(--primary-color); }
+header .container { display: flex; justify-content: space-between; align-items: center; }
+
+
+/* Hero Section (พื้นหลังสีฟ้า) */
+.hero-section {
+    /* พื้นหลังสีฟ้าอ่อน ตามคำขอ */
+    background: linear-gradient(rgba(122, 186, 255, 0.7), rgba(122, 186, 255, 0.7)), url('https://via.placeholder.com/1600x600/343a40/FFFFFF?text=Beautiful+House+Background') no-repeat center center/cover;
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    color: white; /* ข้อความเป็นสีขาวเมื่อพื้นหลังเป็นสี */
+}
+/* ... (โค้ด Hero/Search Bar ที่เหลือ) ... */
+.overlay { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.hero-section h1 { font-size: 3em; font-weight: 700; margin-bottom: 10px; }
+.hero-section p { font-size: 1.2em; margin-bottom: 30px; }
+.search-bar { display: flex; width: 80%; max-width: 600px; background-color: white; border-radius: 8px; overflow: hidden; box-shadow: var(--card-shadow); }
+.search-bar input { flex-grow: 1; border: none; padding: 15px 20px; font-size: 1em; outline: none; color: #333;}
+
+
+/* Buttons */
+.btn-primary { background-color: var(--primary-color); color: white; padding: 15px 30px; border: none; cursor: pointer; font-weight: 600; transition: background-color 0.3s; min-width: 100px; }
+.btn-primary:hover { background-color: #095968; }
+.btn-secondary { background-color: var(--secondary-color); color: white; padding: 10px 15px; border: none; border-radius: 5px; text-decoration: none; display: inline-block; font-size: 0.9em; transition: background-color 0.3s; }
+.btn-secondary:hover { background-color: #9c8065; }
+
+
+/* Search Tools Section */
+.search-tools {
+    padding: 30px 0;
+    background-color: #f0f3f5; 
+    border-bottom: 1px solid #e0e0e0;
+}
+.search-tools h2 { text-align: center; color: var(--text-color); margin-bottom: 25px; font-size: 1.5em; font-weight: 600; }
+.filters-bar { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.filters-bar select, 
+.filters-bar input[type="number"] { padding: 12px 15px; border: 1px solid #ddd; border-radius: 6px; font-size: 1em; min-width: 180px; appearance: none; background-color: white; }
+#apply-filters { padding: 12px 25px; font-size: 1em; }
+
+
+/* Property List */
+.property-list { padding: 60px 0; }
+.property-list h2 { text-align: center; font-size: 2em; margin-bottom: 40px; color: var(--primary-color); }
+.properties-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+
+/* Property Card */
+.property-card { background-color: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: var(--card-shadow); transition: transform 0.3s, box-shadow 0.3s; }
+.property-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); }
+.property-card img { width: 100%; height: 250px; object-fit: cover; display: block; }
+.card-content { padding: 15px; }
+.card-content h3 { font-size: 1.5em; color: var(--primary-color); margin-bottom: 5px; }
+.location { font-size: 0.9em; color: #6c757d; margin-bottom: 10px; }
+.price { font-size: 1.2em; font-weight: 700; color: var(--text-color); margin-bottom: 15px; }
+
+
+/* Contact Section Styles */
+.contact-section { padding: 60px 20px; text-align: center; }
+.contact-section h2 { color: var(--primary-color); margin-bottom: 10px; }
+.contact-info { margin: 30px auto; max-width: 500px; padding: 20px; border-radius: 10px; background-color: #ffffff; box-shadow: var(--card-shadow); }
+.contact-info h3 { color: var(--text-color); font-size: 1.2em; margin-top: 15px; margin-bottom: 5px; }
+.contact-link { display: block; font-size: 1.5em; font-weight: 600; text-decoration: none; transition: color 0.3s; margin-bottom: 15px; }
+.contact-link.phone { color: var(--secondary-color); }
+.contact-link.phone:hover { color: #9c8065; }
+.contact-link.email { color: var(--primary-color); font-size: 1.2em; font-weight: 400; }
+.form-intro { margin-top: 30px; font-size: 1.1em; color: #555; }
+.contact-form { max-width: 600px; margin: 30px auto; display: flex; flex-direction: column; gap: 15px; }
+.contact-form input, .contact-form textarea { padding: 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1em; }
+/* Contact Section Styles */
+/* ... โค้ดส่วน Contact เดิม ... */
+
+.contact-link {
+    display: block;
+    font-size: 1.5em;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+    margin-bottom: 15px;
+}
+/* ... สไตล์ phone และ email เดิม ... */
+
+.contact-link.phone {
+    color: var(--secondary-color); /* สีทองอ่อน/เบจ */
+}
+
+.contact-link.phone:hover {
+    color: #9c8065; 
+}
+
+/* สไตล์ใหม่สำหรับ Line */
+.contact-link.line {
+    color: #00b900; /* สีเขียวของ Line */
+    font-weight: 700;
+    font-size: 1.4em;
+    margin-bottom: 25px;
+}
+
+.contact-link.email {
+    color: var(--primary-color); 
+    font-size: 1.2em;
+    font-weight: 400;
+}
+
+
+/* Footer */
+footer { background-color: #494949; color: white; text-align: center; padding: 20px 0; margin-top: 40px; }
+footer p { font-size: 0.9em; opacity: 0.8; }
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    /* ... (โค้ด responsive ที่เหลือ) ... */
+    .hero-section { height: 350px; }
+    .hero-section h1 { font-size: 2em; }
+    .search-bar { width: 100%; flex-direction: column; }
+    .search-bar input, .btn-primary { width: 100%; }
+    .search-bar input { border-radius: 8px 8px 0 0; }
+    .btn-primary { border-radius: 0 0 8px 8px; }
+    .filters-bar { flex-direction: column; align-items: center; }
+    .filters-bar select, .filters-bar input[type="number"], #apply-filters { width: 100%; max-width: 350px; }
+}
+/* Contact Section Styles */
+/* ... โค้ดส่วน Contact เดิม ... */
+
+.line-qr-code {
+    margin: 20px auto; /* จัดกึ่งกลางและมีระยะห่าง */
+    display: flex; /* ใช้ flexbox เพื่อจัดเรียงข้อความด้านล่าง */
+    flex-direction: column;
+    align-items: center;
+}
+.line-qr-code img {
+    /* สไตล์ที่ใส่ไว้ใน HTML ก็ทำงานได้ดีแล้ว */
+    /* width: 180px; 
+    height: 180px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); */
+}
